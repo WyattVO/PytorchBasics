@@ -1,10 +1,10 @@
-# 🧮 PyTorch Basics: Feedforward Neural Network on MNIST
+# PyTorch Basics: Feedforward Neural Network on MNIST
 
 “Implemented and trained a feedforward neural network on MNIST using PyTorch.”
 
 ---
 
-## 🚀 Project Overview
+## Project Overview
 
 This notebook demonstrates how to build and train a **fully connected neural network (FCNN)** using **PyTorch** on the **MNIST dataset** — a collection of 70,000 handwritten digits (0–9).
 
